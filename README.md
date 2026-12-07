@@ -1,46 +1,37 @@
 ## Silas Apostol
 
-Computer science student at UNC Charlotte (B.A., concentration in AI-Assisted Software
-Engineering), expected May 2028. I design and launch iOS products, and I'm learning to build
-the systems behind them.
+I build iOS apps in Swift and SwiftUI, with Claude Code as my main tool. CS student at UNC Charlotte.
 
-### Strut — [on the App Store](https://apps.apple.com/us/app/strut-walk-more-scroll-less/id6761438303)
+### Strut · [App Store](https://apps.apple.com/us/app/strut-steps-earn-screen-time/id6761438303)
 
-The apps you choose stay blocked until you're on pace for your step goal. Live since June 2026,
-rated 5.0.
+Steps earn screen time. The apps you pick stay blocked until you're on pace for your step goal.
+On the App Store since June 2026, with a companion Apple Watch app.
 
-The product decisions I'm proudest of:
+The parts I'm proudest of:
+- **Step check-in at the block screen.** iOS doesn't promise background updates for step counts,
+  so opening a blocked app asks for a fresh count and lets you in if you're on pace.
+- **A pace curve that fits your day.** An even, all-day pace fails anyone with a job or classes,
+  so onboarding asks about your routine and builds the curve around it.
+- **Friends, leaderboards and challenges**, kept free.
 
-- **A pace curve built around your day.** An even, all-day pace fails anyone with a job or
-  classes, so onboarding asks about your routine and builds a curve that fits it.
-- **A step check-in at the block screen.** Apple Health doesn't update step counts reliably in
-  the background, so opening a blocked app asks you to check your steps. That pulls a fresh
-  count and lets you in if you're on pace.
-- **Paywalls that match the feature you tapped**, instead of one generic upgrade screen.
-- **Friends, leaderboards and challenges, kept free.**
-- **A companion Apple Watch app.** The watch-face complications came from beta tester requests.
+Swift, SwiftUI, Apple Health, Screen Time API, StoreKit, Firebase. The source is private;
+the hardest problems are written up [here](https://silasapostol13-web.github.io/data-structures-portfolio/).
 
-Built on Apple Health, Apple's Screen Time API, StoreKit and Firebase.
+### Buildreel · [public TestFlight](https://testflight.apple.com/join/f48GWtb3)
 
-### [strut-dl](https://github.com/silasapostol13-web/strut-dl)
+An iPhone app that turns what you build with AI into short videos and posts. While you work,
+a Claude Code plugin sends it a screenshot and one sentence per change; the app never posts for you.
 
-Instagram's in-app browser was quietly blocking App Store links, so installs from my bio link
-were being lost. I tested fixes on my own phone over six rounds and shipped a redirect page
-that got people through. Instagram has since stopped blocking, so it's retired; every test
-round is preserved in the repo.
+Swift, SwiftUI, Supabase, and a Claude Code plugin ([source](https://github.com/silasapostol13-web/buildreel-plugin)).
 
-### Coursework
+### Side projects
 
-[Data Structures portfolio](https://github.com/silasapostol13-web/data-structures-portfolio):
-work from ITSC 2214 at UNC Charlotte.
-
-### Before Strut
-
-Co-founded a real estate acquisitions company that closed three deals, and was Leasing Agent of
-the Year at a 1,200-bed community next to UNC Charlotte.
-
-### Looking for
-
-Summer 2027 internships in product, solutions engineering or growth, in Austin or remote.
+- **[fortnite-chest-route](https://github.com/silasapostol13-web/fortnite-chest-route)**: picks the best
+  landing spot and the chest route that opens the most chests before the storm, built on the graph and
+  Dijkstra code from my Data Structures class.
+- **[strut-dl](https://github.com/silasapostol13-web/strut-dl)**: Instagram's in-app browser was blocking
+  App Store links from my bio. Six rounds of tests on my phone to find the one way out.
+- **[reel-inbox](https://github.com/silasapostol13-web/reel-inbox)**: share a Reel from your iPhone with a
+  note; your Mac transcribes it and Claude Code reads it over MCP.
 
 [LinkedIn](https://www.linkedin.com/in/silas-apostol-b377b7293/) · silasapostol13@gmail.com
