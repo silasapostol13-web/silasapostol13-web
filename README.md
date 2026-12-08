@@ -22,8 +22,9 @@ the hardest problems are written up [here](https://silasapostol13-web.github.io/
 
 ### Buildreel · [public TestFlight](https://testflight.apple.com/join/f48GWtb3)
 
-An iPhone app that turns what you build with AI into short videos and posts. While you work,
-a Claude Code plugin sends it a screenshot and one sentence per change; the app never posts for you.
+An iPhone app that makes marketing posts for the app you're building with Claude Code or Codex.
+While you build, your AI sends it a screenshot and one line about what changed (never your code or
+chats). Nothing posts until you say so.
 
 Swift, SwiftUI, Supabase, and a Claude Code plugin ([source](https://github.com/silasapostol13-web/buildreel-plugin)).
 
