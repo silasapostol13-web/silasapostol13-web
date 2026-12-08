@@ -1,11 +1,14 @@
 ## Silas Apostol
 
-I build iOS apps in Swift and SwiftUI, with Claude Code as my main tool. CS student at UNC Charlotte.
+I build iOS apps and tools for Claude Code. My app Strut has been on the App Store since June 2026,
+with an Apple Watch app. I'm a CS student at UNC Charlotte.
+
+How I work: I design the product, direct Claude Code through the build, and debug it on my own phone
+until it's right.
 
 ### Strut · [App Store](https://apps.apple.com/us/app/strut-steps-earn-screen-time/id6761438303)
 
 Steps earn screen time. The apps you pick stay blocked until you're on pace for your step goal.
-On the App Store since June 2026, with a companion Apple Watch app.
 
 The parts I'm proudest of:
 - **Step check-in at the block screen.** iOS doesn't promise background updates for step counts,
@@ -26,12 +29,13 @@ Swift, SwiftUI, Supabase, and a Claude Code plugin ([source](https://github.com/
 
 ### Side projects
 
+- **[reel-inbox](https://github.com/silasapostol13-web/reel-inbox)**: a Claude Code tool (an MCP server)
+  anyone can install. Share a Reel from your iPhone with a note; your Mac transcribes it locally, and
+  Claude Code can read all of it later.
 - **[fortnite-chest-route](https://github.com/silasapostol13-web/fortnite-chest-route)**: picks the best
   landing spot and the chest route that opens the most chests before the storm, built on the graph and
-  Dijkstra code from my Data Structures class.
+  Dijkstra code from my Data Structures class. It runs live over the game ([video](https://youtube.com/shorts/biYvF3ikXlw)).
 - **[strut-dl](https://github.com/silasapostol13-web/strut-dl)**: Instagram's in-app browser was blocking
   App Store links from my bio. Six rounds of tests on my phone to find the one way out.
-- **[reel-inbox](https://github.com/silasapostol13-web/reel-inbox)**: share a Reel from your iPhone with a
-  note; your Mac transcribes it and Claude Code reads it over MCP.
 
 [LinkedIn](https://www.linkedin.com/in/silas-apostol-b377b7293/) · silasapostol13@gmail.com
