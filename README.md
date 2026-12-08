@@ -18,7 +18,7 @@ The parts I'm proudest of:
 - **Friends, leaderboards and challenges**, kept free.
 
 Swift, SwiftUI, Apple Health, Screen Time API, StoreKit, Firebase. The source is private;
-the hardest problems are written up [here](https://silasapostol13-web.github.io/data-structures-portfolio/).
+the hardest problems are written up [here](https://silasapostol13-web.github.io/).
 
 ### Buildreel · [public TestFlight](https://testflight.apple.com/join/f48GWtb3)
 
