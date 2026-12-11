@@ -1,7 +1,8 @@
 ## Silas Apostol
 
 I build iOS apps and tools for Claude Code. My app Strut has been on the App Store since June 2026,
-with an Apple Watch app. I'm a CS student at UNC Charlotte.
+with an Apple Watch app. I'm a CS student at UNC Charlotte (graduating May 2028), looking for a
+Summer 2027 software engineering internship.
 
 How I work: I design the product, direct Claude Code through the build, and debug it on my own phone
 until it's right.
@@ -36,7 +37,8 @@ Supabase, Cloudflare, and a connector Claude Code talks to over MCP.
   Claude Code can read all of it later.
 - **[fortnite-chest-route](https://github.com/silasapostol13-web/fortnite-chest-route)**: picks the best
   landing spot and the chest route that opens the most chests before the storm, built on the graph and
-  Dijkstra code from my Data Structures class. It runs live over the game ([video](https://youtube.com/shorts/biYvF3ikXlw)).
+  Dijkstra code from my Data Structures class. Claude Code and Codex wrote the rest while I directed
+  it and tested it in real matches. It runs live over the game ([video](https://youtube.com/shorts/biYvF3ikXlw)).
 - **[strut-dl](https://github.com/silasapostol13-web/strut-dl)**: Instagram's in-app browser was blocking
   App Store links from my bio. Six rounds of tests on my phone to find the one way out.
 
