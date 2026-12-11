@@ -20,13 +20,14 @@ The parts I'm proudest of:
 Swift, SwiftUI, Apple Health, Screen Time API, StoreKit, Firebase. The source is private;
 the hardest problems are written up [here](https://silasapostol13-web.github.io/).
 
-### Buildreel · [public TestFlight](https://testflight.apple.com/join/f48GWtb3)
+### Buildreel · web app in progress
 
-An iPhone app that makes marketing posts for the app you're building with Claude Code or Codex.
-While you build, your AI sends it a screenshot and one line about what changed (never your code or
-chats). Nothing posts until you say so.
+Makes marketing posts for the app you're building with Claude Code or Codex. While you build, your AI
+sends it a screenshot and one line about what changed (never your code or chats). Nothing posts until
+you approve it. It started as an iPhone app; I stopped that beta in December 2026 and I'm rebuilding
+it as a web app. Not public yet.
 
-Swift, SwiftUI, Supabase, and a Claude Code plugin ([source](https://github.com/silasapostol13-web/buildreel-plugin)).
+Supabase, Cloudflare, and a connector Claude Code talks to over MCP.
 
 ### Side projects
 
